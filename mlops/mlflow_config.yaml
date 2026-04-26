@@ -1,0 +1,9 @@
+experiment_name: "chestxray_multipathology_synthetic"
+tracking_uri: "./mlruns"
+artifact_location: "./mlruns/artifacts"
+tags:
+  portfolio: "asad-mads"
+  category: "06_computer_vision"
+  project_id: "31"
+  data_origin: "synthetic"
+  clinical_use: "FORBIDDEN"
